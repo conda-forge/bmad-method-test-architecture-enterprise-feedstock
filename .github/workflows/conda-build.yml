@@ -125,8 +125,9 @@ jobs:
             runs_on: ['macos-15']
             tools_install_dir: ~/miniforge3
           - CONFIG: win_64_nodejs24
+            CONFIG_SHORT: win_64_nodejs24
             CF_BUILD_PLATFORM: win-64
-            STORE_BUILD_ARTIFACTS: False
+            STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
@@ -137,8 +138,9 @@ jobs:
             runs_on: ['windows-2022']
             tools_install_dir: D:\Miniforge
           - CONFIG: win_64_nodejs26
+            CONFIG_SHORT: win_64_nodejs26
             CF_BUILD_PLATFORM: win-64
-            STORE_BUILD_ARTIFACTS: False
+            STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: D:\\bld\\
             docker_run_args: 
