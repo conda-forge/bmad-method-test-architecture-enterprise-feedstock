@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "4.11.0"
+  version: "5.0.0"
 
 package:
   name: bmad-method-test-architecture-enterprise
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://github.com/bmad-code-org/bmad-method-test-architecture-enterprise/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e41193a3a4de4addedd26a4c9502f5514e34078c8b09742bb02896d9b0f58509
+  sha256: 88e22a2b633c1cf8e21b8c20a4bcb4018e945554a9fe06fcba944ea06ba803cd
 
 build:
-  number: 1
+  number: 0
   noarch: generic
 
 requirements:
@@ -22,7 +22,7 @@ requirements:
     - pnpm
     - pnpm-licenses
   run:
-    - nodejs
+    - nodejs >=22.20.0
     - if: unix
       then: __unix
     - if: win
