@@ -13,16 +13,16 @@ source:
   sha256: e41193a3a4de4addedd26a4c9502f5514e34078c8b09742bb02896d9b0f58509
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
 requirements:
   build:
-    - nodejs >=22.20.0
+    - nodejs
     - pnpm
     - pnpm-licenses
   run:
-    - nodejs >=22.20.0
+    - nodejs
     - if: unix
       then: __unix
     - if: win
